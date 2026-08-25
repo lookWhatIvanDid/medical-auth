@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm i*)",
+      "Skill(update-config)",
+      "Bash(rtk ls *)",
+      "Bash(rtk npx *)",
+      "Bash(rtk read *)",
+      "Bash(rtk grep *)",
+      "Bash(rtk tsc *)",
+      "Bash(mkdir -p /Users/bruh/Documents/Work/claude-promt-app/frontend/src/lib /Users/bruh/Documents/Work/claude-promt-app/frontend/src/components /Users/bruh/Documents/Work/claude-promt-app/frontend/src/app/dashboard/patients/\\\\[id\\\\])",
+      "Bash(rtk npm *)",
+      "Bash(rtk git *)"
+    ],
+    "additionalDirectories": [
+      "/Users/bruh/Documents/Work/claude-promt-app/frontend/src/app/dashboard/patients"
+    ]
+  }
+}

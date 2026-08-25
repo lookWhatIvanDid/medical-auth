@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(git *)",
+      "Bash(open -a Docker)",
+      "Bash(rtk docker *)",
+      "Bash(docker run *)",
+      "Bash(lsof -nP -iTCP:5432 -sTCP:LISTEN)",
+      "Bash(lsof -nP -iTCP:6379 -sTCP:LISTEN)",
+      "Bash(docker rm *)",
+      "Bash(docker exec *)",
+      "Bash(npm run *)",
+      "Bash(disown)",
+      "Bash(break)",
+      "Bash(rtk ps *)",
+      "Bash(npm run dev -- -p 3001 > /tmp/frontend-dev.log 2>&1 & *)"
+    ],
+    "deny": [
+      "Bash(git push *)",
+      "Read(.env*)"
+    ],
+    "ask": [
+      "Bash(git commit *)"
+    ],
+    "additionalDirectories": [
+      "/tmp"
+    ]
+  }
+}
