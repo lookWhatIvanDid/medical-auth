@@ -1,0 +1,28 @@
+# compiled output
+/dist
+/node_modules
+
+# logs
+*.log
+
+# env
+.env
+.env.*
+!.env.example
+
+# drizzle
+/drizzle
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+
+# OS
+.DS_Store
+
+# tests
+/coverage
